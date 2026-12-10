@@ -30,6 +30,14 @@ Focado em performance e simplicidade: o Mestre roda o aplicativo no PC e os joga
 * [Node.js](https://nodejs.org/) instalado.
 * (Opcional) Radmin VPN ou Hamachi para jogar com amigos via internet.
 
+### Instalação e Execução (Run Locally)
+```bash
+git clone https://github.com/Ramon-Zo0m/MeuVTT.git
+cd MeuVTT
+npm install
+npm start
+```
+
 ## 🎮 Controles e Atalhos
 
 ### Para o Mestre e Jogadores
